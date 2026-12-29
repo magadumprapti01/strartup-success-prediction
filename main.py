@@ -4,7 +4,7 @@ import pandas as pd
 import joblib
 
 # Load trained model
-saved = joblib.load("startup-model.joblib")
+saved = joblib.load("startup-success.joblib")
 model = saved["model"]
 
 app = FastAPI(

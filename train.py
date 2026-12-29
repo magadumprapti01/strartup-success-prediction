@@ -109,6 +109,6 @@ joblib.dump({
     "model": model,
     "features": features,
     "classes": list(model.classes_)
-}, "startup-model.joblib")
+}, "startup-success.joblib")
 
-print("\nModel saved as startup-model.joblib")
+print("\nModel saved as startup-success.joblib")
